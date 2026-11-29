@@ -2,3 +2,5 @@ node_modules/
 vendor/
 .evidence/
 *.log
+.env
+.env.*
