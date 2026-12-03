@@ -1,4 +1,4 @@
-// Haiku builder's bot. Changes from the starter, all measured in the simulator (see DONE.md):
+// Haiku builder's bot. Changes from the starter, all measured in the simulator (see docs/bot-notes.md):
 //  - fights from 3 tiles (the starter stops at 5): inside 3 the bot stands and trades shots, which
 //    beat the starter 163-0 (37 draws) where 5 gave roughly even results;
 //  - shots lead the target by its last-tick displacement over the shot's flight time (a shot flies

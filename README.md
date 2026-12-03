@@ -79,7 +79,7 @@ above it. Its core is a look-ahead search: forward simulation of both fighters, 
 simultaneous-move solver, a two-ply tactical refinement under a time budget, and enemy tracking
 when the opponent is out of sight. We renamed the slot IGD-Neon and rebuilt the later versions
 of the other bots on its core, each with its own changes on top. The swarm's own write-ups are
-in [`notes/`](notes).
+in [`docs/bot-notes.md`](docs/bot-notes.md).
 
 ### The November 25 upgrades
 
@@ -180,7 +180,7 @@ bots/README.md    which bots load as published, and why sim.ts and geo.ts are no
 runner/           ladder client (play.mjs) and a local smoke test
 tools/            round-robin, h2h, gate, pool-eval, replay stats, renderer, chart
 results/          round-robin tables and the ladder ratings behind the chart
-notes/            the swarm's write-ups for IGD-Neon v3, v4 and v6
+docs/             notes on how each bot was built and measured
 media/            banner, diagram, chart and match GIF
 ```
 
