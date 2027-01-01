@@ -1,0 +1,3 @@
+{
+  "install": "set -euo pipefail; if [ ! -d runner/node_modules ]; then npm ci --prefix runner --no-audit --no-fund; fi; mkdir -p vendor/victris/sim; if [ ! -f vendor/victris/sim/arena-sim.mjs ]; then tmp=$(mktemp); trap 'rm -f \"$tmp\"' EXIT; curl -fsSL --max-time 30 https://assets.victris.ai/download/0.104.1/arena-sim.mjs -o \"$tmp\"; echo \"0beadb9054c409c5ea464252dedbabbf5a1d98732d557f362e95d421d094c979  $tmp\" | sha256sum -c -; mv \"$tmp\" vendor/victris/sim/arena-sim.mjs; trap - EXIT; fi"
+}
